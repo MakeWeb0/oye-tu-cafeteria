@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¡Oye, tú! — Cafetería en Alicante · Coffee · Brunch · Tea</title>
+<meta name="description" content="Cafetería ¡Oye, tú! en Avenida Doctor Gadea 16, Alicante. Café de especialidad, brunch todo el día, tostadas, pancakes, gofres y tés. Terraza, wifi y para llevar.">
+<meta name="theme-color" content="#0d0d0e">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="¡Oye, tú! — Cafetería en Alicante">
+<meta property="og:description" content="Café de especialidad, brunch y tardes de té en el corazón de Alicante.">
+<meta property="og:image" content="assets/interior2.jpg">
+<meta property="og:locale" content="es_ES">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-180.png" sizes="180x180">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..500&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Cafetería ¡Oye, tú!",
+  "image": "assets/interior2.jpg",
+  "servesCuisine": ["Café de especialidad", "Brunch", "Desayunos"],
+  "priceRange": "€€",
+  "telephone": "+34865685807",
+  "email": "cafeteria@oyetu.es",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida Doctor Gadea, 16",
+    "postalCode": "03001",
+    "addressLocality": "Alicante",
+    "addressRegion": "Alicante",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"20:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"21:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"20:00"}
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="nav__brand" href="#inicio" aria-label="¡Oye, tú! — inicio">
+      <img src="assets/logo-white.png" alt="¡Oye, tú!" class="nav__logo nav__logo--light">
+      <img src="assets/logo-black.png" alt="" aria-hidden="true" class="nav__logo nav__logo--dark">
+    </a>
+
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#nosotros">Nosotros</a>
+      <a href="#carta">Carta</a>
+      <a href="#galeria">Galería</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+
+    <div class="nav__side">
+      <span class="status" id="statusNav" hidden><i class="status__dot"></i><span class="status__txt"></span></span>
+      <a class="btn btn--sm btn--solid" href="tel:+34865685807">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.2.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.3 2.2z"/></svg>
+        <span>865 68 58 07</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile" id="mobileMenu" hidden>
+  <nav aria-label="Menú móvil">
+    <a href="#nosotros"><em>01</em> Nosotros</a>
+    <a href="#carta"><em>02</em> Carta</a>
+    <a href="#galeria"><em>03</em> Galería</a>
+    <a href="#visitanos"><em>04</em> Visítanos</a>
+  </nav>
+  <div class="mobile__foot">
+    <a href="tel:+34865685807">865 68 58 07</a>
+    <a href="mailto:cafeteria@oyetu.es">cafeteria@oyetu.es</a>
+    <p>Avd. Doctor Gadea, 16 · 03001 Alicante</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__bg">
+    <img src="local.webp" alt="Fachada de la cafetería ¡Oye, tú! en Alicante de noche" class="hero__photo">
+    <div class="hero__veil"></div>
+    <div class="hero__grain" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero__in">
+    <p class="eyebrow eyebrow--light">Coffee · Brunch · Tea — Alicante</p>
+    <h1 class="hero__logo">
+      <img src="assets/logo-white.png" alt="¡Oye, tú! Cafetería">
+    </h1>
+    <p class="hero__claim">Café de especialidad, brunch a cualquier hora y tardes de té en pleno centro de <em>Alicante</em>.</p>
+
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="#carta">Ver la carta</a>
+      <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Avenida+Doctor+Gadea+16+03001+Alicante" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+
+    <span class="status status--hero" id="statusHero" hidden><i class="status__dot"></i><span class="status__txt"></span></span>
+  </div>
+
+  <div class="hero__foot">
+    <span>Avd. Doctor Gadea, 16 · 03001 Alicante</span>
+    <span class="hero__scroll">Desliza <i></i></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Café de especialidad ✦ Brunch todo el día ✦ Tostadas artesanas ✦ Pancakes &amp; gofres ✦ Tés en hebra ✦ Repostería casera ✦ Terraza ✦ Wifi gratis ✦&nbsp;</span>
+    <span>Café de especialidad ✦ Brunch todo el día ✦ Tostadas artesanas ✦ Pancakes &amp; gofres ✦ Tés en hebra ✦ Repostería casera ✦ Terraza ✦ Wifi gratis ✦&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============ NOSOTROS ============ -->
+<section class="about section" id="nosotros">
+  <div class="marble-bg" aria-hidden="true"></div>
+  <div class="wrap about__grid">
+
+    <div class="about__text reveal">
+      <p class="eyebrow">01 — Nosotros</p>
+      <h2 class="h2 h2--sm">Un <em>«oye, tú»</em> a media mañana y el día ya sabe mejor.</h2>
+      <p class="lead">Somos una cafetería de barrio en la Avenida Doctor Gadea. Mármol, plantas de verdad y un neón que se ve desde la esquina: no hace falta mucho más para sentirse en casa.</p>
+      <p>Molemos café de especialidad al momento, horneamos el dulce cada mañana y montamos las tostadas con producto fresco. Sin prisa y sin postureo: desayunos largos, brunch a cualquier hora y meriendas que se alargan hasta que el sol se pone sobre la Explanada.</p>
+
+      <ul class="facts">
+        <li><strong>4,6</strong><span>★ en Google<br>+100 reseñas</span></li>
+        <li><strong>08:00</strong><span>Abrimos<br>entre semana</span></li>
+        <li><strong>100%</strong><span>Repostería<br>casera</span></li>
+      </ul>
+
+      <div class="chips">
+        <span>Terraza</span><span>Wifi gratis</span><span>Para llevar</span>
+        <span>Accesible</span><span>Aire acondicionado</span><span>Eventos privados</span>
+      </div>
+    </div>
+
+    <div class="about__media reveal">
+      <figure class="about__shot about__shot--main">
+        <img src="local2.webp" alt="Interior de ¡Oye, tú! con pared vegetal y rótulo de neón" loading="lazy">
+      </figure>
+      <figure class="about__shot about__shot--sm">
+        <img src="assets/planta.jpg" alt="Rincón con monstera y silla blanca" loading="lazy">
+      </figure>
+      <div class="about__note">
+        <p>Tienen una carta variadísima, muy bien ubicado y a buen precio.</p>
+        <cite>Reseña en Google</cite>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ ESPECIALIDADES ============ -->
+<section class="specials section">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow">02 — Lo que nos piden siempre</p>
+      <h2 class="h2">Nuestras <em>especialidades</em></h2>
+    </header>
+
+    <div class="specials__grid">
+      <article class="spc reveal">
+        <div class="spc__img"><img src="assets/toast.jpg" alt="Tostada de hummus de menta con tomate" loading="lazy"></div>
+        <div class="spc__body">
+          <h3>Tostada de hummus de menta</h3>
+          <p>Masa madre, hummus de menta fresca y tomate de temporada. La que todo el mundo repite.</p>
+        </div>
+      </article>
+      <article class="spc reveal">
+        <div class="spc__img"><img src="assets/waffle.jpg" alt="Gofre salado con huevo" loading="lazy"></div>
+        <div class="spc__body">
+          <h3>Gofre salado</h3>
+          <p>Crujiente por fuera, tierno por dentro, con huevo a baja temperatura y bacon ahumado.</p>
+        </div>
+      </article>
+      <article class="spc reveal">
+        <div class="spc__img"><img src="assets/pancakes.jpg" alt="Torre de pancakes americanos con sirope" loading="lazy"></div>
+        <div class="spc__body">
+          <h3>American pancakes</h3>
+          <p>Torre esponjosa con sirope de arce, mantequilla y fruta fresca. Desayuno o merienda, tú decides.</p>
+        </div>
+      </article>
+      <article class="spc reveal">
+        <div class="spc__img"><img src="assets/latte-art.jpg" alt="Café latte con arte en la espuma" loading="lazy"></div>
+        <div class="spc__body">
+          <h3>Flat white de especialidad</h3>
+          <p>Grano tostado cerca de casa, molido al momento y una leche texturizada como debe ser.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CARTA ============ -->
+<section class="menu section" id="carta">
+  <div class="marble-bg marble-bg--soft" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="sec-head sec-head--center reveal">
+      <p class="eyebrow">03 — La carta</p>
+      <h2 class="h2">Para desayunar, para <em>quedarse</em><br>y para volver mañana</h2>
+    </header>
+
+    <div class="filters reveal">
+      <button class="filters__btn is-active" data-cat="all">Todo</button>
+      <button class="filters__btn" data-cat="cafes">Cafés</button>
+      <button class="filters__btn" data-cat="brunch">Brunch &amp; tostadas</button>
+      <button class="filters__btn" data-cat="dulce">Dulce</button>
+      <button class="filters__btn" data-cat="bebidas">Bebidas &amp; tés</button>
+    </div>
+
+    <div class="menu__cols" id="menuCols">
+
+      <section class="menu__group" data-cat="cafes">
+        <h3 class="menu__ttl"><span>Cafés</span><i></i></h3>
+        <ul class="menu__list">
+          <li><span class="menu__name">Espresso</span><span class="menu__dots"></span><span class="menu__price">1,40</span><em>Grano de especialidad, molido al momento</em></li>
+          <li><span class="menu__name">Cortado</span><span class="menu__dots"></span><span class="menu__price">1,50</span></li>
+          <li><span class="menu__name">Cappuccino</span><span class="menu__dots"></span><span class="menu__price">2,20</span></li>
+          <li><span class="menu__name">Flat white</span><span class="menu__dots"></span><span class="menu__price">2,40</span><em>Doble ristretto y leche texturizada</em></li>
+          <li><span class="menu__name">Latte</span><span class="menu__dots"></span><span class="menu__price">2,60</span></li>
+          <li><span class="menu__name">Filtrado V60</span><span class="menu__dots"></span><span class="menu__price">3,20</span><em>Origen rotativo, pregunta por el del día</em></li>
+          <li><span class="menu__name">Iced latte</span><span class="menu__dots"></span><span class="menu__price">3,00</span></li>
+          <li><span class="menu__name">Café alicantino</span><span class="menu__dots"></span><span class="menu__price">2,80</span><em>Con leche condensada y un toque de licor</em></li>
+        </ul>
+      </section>
+
+      <section class="menu__group" data-cat="brunch">
+        <h3 class="menu__ttl"><span>Brunch &amp; tostadas</span><i></i></h3>
+        <ul class="menu__list">
+          <li><span class="menu__name">Tostada de hummus de menta</span><span class="menu__dots"></span><span class="menu__price">5,50</span><em>Masa madre, hummus de menta y tomate</em></li>
+          <li><span class="menu__name">Tostada de aguacate y huevo</span><span class="menu__dots"></span><span class="menu__price">7,20</span><em>Aguacate, huevo poché y semillas</em></li>
+          <li><span class="menu__name">Tostada de salmón</span><span class="menu__dots"></span><span class="menu__price">8,40</span><em>Queso crema, eneldo y alcaparras</em></li>
+          <li><span class="menu__name">Tostada clásica</span><span class="menu__dots"></span><span class="menu__price">3,20</span><em>Tomate, aceite de oliva virgen extra y sal</em></li>
+          <li><span class="menu__name">Huevos benedictinos</span><span class="menu__dots"></span><span class="menu__price">9,60</span></li>
+          <li><span class="menu__name">Brunch ¡Oye, tú!</span><span class="menu__dots"></span><span class="menu__price">12,90</span><em>Huevos, bacon, tostada, fruta, zumo y café</em></li>
+          <li><span class="menu__name">Bowl de yogur y granola</span><span class="menu__dots"></span><span class="menu__price">5,90</span></li>
+        </ul>
+      </section>
+
+      <section class="menu__group" data-cat="dulce">
+        <h3 class="menu__ttl"><span>Dulce</span><i></i></h3>
+        <ul class="menu__list">
+          <li><span class="menu__name">American pancakes</span><span class="menu__dots"></span><span class="menu__price">6,90</span><em>Sirope de arce, mantequilla y fruta fresca</em></li>
+          <li><span class="menu__name">Pancakes red velvet</span><span class="menu__dots"></span><span class="menu__price">7,50</span></li>
+          <li><span class="menu__name">Gofre salado</span><span class="menu__dots"></span><span class="menu__price">8,20</span><em>Huevo a baja temperatura y bacon</em></li>
+          <li><span class="menu__name">Gofre de chocolate y fresas</span><span class="menu__dots"></span><span class="menu__price">6,80</span></li>
+          <li><span class="menu__name">Croissant artesano</span><span class="menu__dots"></span><span class="menu__price">2,20</span></li>
+          <li><span class="menu__name">Tarta de zanahoria</span><span class="menu__dots"></span><span class="menu__price">4,50</span><em>Casera, con frosting de queso</em></li>
+          <li><span class="menu__name">Cheesecake del día</span><span class="menu__dots"></span><span class="menu__price">4,80</span></li>
+        </ul>
+      </section>
+
+      <section class="menu__group" data-cat="bebidas">
+        <h3 class="menu__ttl"><span>Bebidas &amp; tés</span><i></i></h3>
+        <ul class="menu__list">
+          <li><span class="menu__name">Té e infusiones en hebra</span><span class="menu__dots"></span><span class="menu__price">2,60</span><em>Selección de 12 variedades</em></li>
+          <li><span class="menu__name">Matcha latte</span><span class="menu__dots"></span><span class="menu__price">3,80</span></li>
+          <li><span class="menu__name">Chai latte</span><span class="menu__dots"></span><span class="menu__price">3,60</span></li>
+          <li><span class="menu__name">Smoothie de frutos rojos</span><span class="menu__dots"></span><span class="menu__price">4,50</span></li>
+          <li><span class="menu__name">Limonada de menta y jengibre</span><span class="menu__dots"></span><span class="menu__price">3,60</span></li>
+          <li><span class="menu__name">Zumo de naranja natural</span><span class="menu__dots"></span><span class="menu__price">3,20</span></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <p class="menu__foot reveal">Carta orientativa · Consulta el pase del día y las opciones sin gluten y veganas en el local.</p>
+  </div>
+</section>
+
+<!-- ============ GALERÍA ============ -->
+<section class="gallery section" id="galeria">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow">04 — El local</p>
+      <h2 class="h2">Mármol, plantas y<br>un <em>neón</em> encendido</h2>
+    </header>
+  </div>
+
+  <div class="gal" id="gal">
+    <figure class="gal__it gal__it--big reveal"><img src="local.webp" alt="Fachada de ¡Oye, tú! iluminada de noche" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/interior2.jpg" alt="Sala de la cafetería con plantas" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/cafe-cups.jpg" alt="Brindis con cafés" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/toast2.jpg" alt="Tostada con huevo y aguacate" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/cafe-minimal.jpg" alt="Café con sombras sobre la mesa" loading="lazy"></figure>
+    <figure class="gal__it gal__it--big reveal"><img src="local2.webp" alt="Pared vegetal con el neón ¡Oye, tú!" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/interior.jpg" alt="Barra de la cafetería" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/croissant.jpg" alt="Croissant recién horneado" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/te.jpg" alt="Té en hebra servido en taza" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/cafe-filtro.jpg" alt="Café filtrado en preparación" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/smoothie.jpg" alt="Smoothies de frutos rojos" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/interior3.jpg" alt="Ambiente de la cafetería" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/tostada-huevo.jpg" alt="Tostada de aguacate con huevo" loading="lazy"></figure>
+    <figure class="gal__it reveal"><img src="assets/cafe-frio.jpg" alt="Café con hielo" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ============ RESEÑAS ============ -->
+<section class="reviews section">
+  <div class="wrap">
+    <header class="sec-head sec-head--center reveal">
+      <p class="eyebrow eyebrow--light">05 — Lo que dicen</p>
+      <h2 class="h2 h2--light">4,6 sobre 5 <em>y subiendo</em></h2>
+      <div class="stars" aria-label="Valoración media de 4,6 sobre 5">★ ★ ★ ★ ★</div>
+    </header>
+
+    <div class="rev__grid">
+      <blockquote class="rev reveal">
+        <p>«La tostada con hummus de menta y tomate estaba riquísima, y el café inmejorable.»</p>
+        <cite>Reseña en Google</cite>
+      </blockquote>
+      <blockquote class="rev reveal">
+        <p>«El gofre salado es espectacular. Los cafés, buenísimos, y la atención muy ideal.»</p>
+        <cite>Reseña en Google</cite>
+      </blockquote>
+      <blockquote class="rev reveal">
+        <p>«Carta variadísima, muy bien ubicado y a buen precio. Repetiremos seguro.»</p>
+        <cite>Reseña en Google</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISÍTANOS ============ -->
+<section class="visit section" id="visitanos">
+  <div class="wrap visit__grid">
+
+    <div class="visit__info reveal">
+      <p class="eyebrow">06 — Visítanos</p>
+      <h2 class="h2">Te esperamos en<br><em>Doctor Gadea, 16</em></h2>
+
+      <div class="hours">
+        <h3 class="hours__ttl">Horario</h3>
+        <ul id="hoursList">
+          <li data-days="1,2,3,4,5"><span>Lunes a viernes</span><b>08:00 — 20:00</b></li>
+          <li data-days="6"><span>Sábado</span><b>09:00 — 21:00</b></li>
+          <li data-days="0"><span>Domingo</span><b>10:00 — 20:00</b></li>
+        </ul>
+        <span class="status status--block" id="statusVisit" hidden><i class="status__dot"></i><span class="status__txt"></span></span>
+      </div>
+
+      <div class="contact">
+        <a class="contact__row" href="https://www.google.com/maps/search/?api=1&query=Avenida+Doctor+Gadea+16+03001+Alicante" target="_blank" rel="noopener">
+          <span class="contact__k">Dirección</span>
+          <span class="contact__v">Avd. Doctor Gadea, 16 · 03001 Alicante, España</span>
+        </a>
+        <a class="contact__row" href="tel:+34865685807">
+          <span class="contact__k">Teléfono</span>
+          <span class="contact__v">+34 865 68 58 07</span>
+        </a>
+        <a class="contact__row" href="mailto:cafeteria@oyetu.es">
+          <span class="contact__k">Email</span>
+          <span class="contact__v">cafeteria@oyetu.es</span>
+        </a>
+        <a class="contact__row" href="https://www.instagram.com/oyetucafe/" target="_blank" rel="noopener">
+          <span class="contact__k">Instagram</span>
+          <span class="contact__v">@oyetucafe</span>
+        </a>
+      </div>
+
+      <div class="pay">
+        <p class="pay__ttl">Aceptamos</p>
+        <span>Visa</span><span>Mastercard</span><span>Amex</span><span>Maestro</span><span>Apple Pay</span><span>Contactless</span><span>Efectivo</span>
+      </div>
+    </div>
+
+    <div class="visit__map reveal">
+      <iframe
+        title="Mapa de la cafetería ¡Oye, tú! en Avenida Doctor Gadea 16, Alicante"
+        src="https://www.google.com/maps?q=Avenida%20Doctor%20Gadea%2016%2C%2003001%20Alicante&output=embed"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <img src="assets/logo-white.png" alt="¡Oye, tú!" class="foot__logo">
+      <p class="foot__claim">Coffee · Brunch · Tea<br>Alicante</p>
+    </div>
+
+    <div class="foot__grid">
+      <div>
+        <h4>Dónde</h4>
+        <p>Avd. Doctor Gadea, 16<br>03001 Alicante, España</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p><a href="tel:+34865685807">+34 865 68 58 07</a><br><a href="mailto:cafeteria@oyetu.es">cafeteria@oyetu.es</a></p>
+      </div>
+      <div>
+        <h4>Horario</h4>
+        <p>L–V 08:00–20:00<br>S 09:00–21:00<br>D 10:00–20:00</p>
+      </div>
+      <div>
+        <h4>Síguenos</h4>
+        <p><a href="https://www.instagram.com/oyetucafe/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.google.com/maps/search/?api=1&query=Avenida+Doctor+Gadea+16+03001+Alicante" target="_blank" rel="noopener">Google Maps</a></p>
+      </div>
+    </div>
+
+    <div class="foot__bar">
+      <span>© <span id="year">2026</span> Cafetería ¡Oye, tú! — Todos los derechos reservados.</span>
+      <span class="foot__legal"><a href="#">Aviso legal</a> · <a href="#">Privacidad</a> · <a href="#">Cookies</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" hidden>
+  <button class="lb__x" id="lbClose" aria-label="Cerrar">&times;</button>
+  <button class="lb__nav lb__prev" id="lbPrev" aria-label="Anterior">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb__nav lb__next" id="lbNext" aria-label="Siguiente">&#8250;</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
